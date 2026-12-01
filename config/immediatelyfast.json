@@ -1,6 +1,6 @@
 {
   "REGULAR_INFO": "----- Regular config values below -----",
-  "enhanced_batching": false,
+  "enhanced_batching": true,
   "font_atlas_resizing": true,
   "font_atlas_size": 1024,
   "map_atlas_generation": false,

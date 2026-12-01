@@ -7,12 +7,12 @@
 	#How often leaves fall from trees (multiplier, 0 disables falling leaves).
 	# Default: 1.0
 	# Range: 0.0 ~ 10.0
-	fallRate = 0.67
+	fallRate = 0.5
 	#Whether the tree matters: birches shed more leaves, spruces and other conifers hardly any.
 	treeFallRates = true
 	#Whether leaves placed by players (hedges, leaf roofs, decorations) shed leaves and get a leaf carpet
 	#under them like trees do. Off keeps builds tidy; leaves broken by hand still burst either way.
-	placedLeaves = false
+	placedLeaves = true
 	#Radius around the camera, in blocks, in which trees drop leaves.
 	# Default: 32
 	# Range: 8 ~ 96

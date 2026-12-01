@@ -115,10 +115,6 @@
       "equipment/#rpg_series:loot_reference/tier_0_armors -\u003e #rpg_series:loot_tier/tier_0_accessories": "matched minecraft:leather_helmet, share 1.00, rolls 0.13, plain",
       "equipment (total)": "rolls 0.63, injected 0.63"
     },
-    "morevillagers:chests/village/village_hunter": {
-      "equipment/#rpg_series:loot_reference/tier_1_treasures -\u003e #rpg_series:loot_tier/tier_1_accessories": "matched minecraft:emerald, share 0.04, rolls 0.01, plain",
-      "equipment (total)": "rolls 0.01, injected 0.01"
-    },
     "minecraft:chests/trial_chambers/intersection_barrel": {
       "equipment/#rpg_series:loot_reference/golden_weapons -\u003e #rpg_series:loot_theme/golden_weapon": "matched minecraft:golden_axe, share 0.12, rolls 0.06, plain",
       "equipment/#rpg_series:loot_reference/tier_2_weapons -\u003e #rpg_series:loot_tier/tier_2_weapons": "matched minecraft:diamond_axe, share 0.03, rolls 0.02, enchanted",
@@ -285,10 +281,6 @@
       "scrolls/#rpg_series:loot_reference/tier_1_armors -\u003e spell_engine:spell_scroll": "matched minecraft:turtle_helmet, share 1.00, rolls 0.13, plain",
       "scrolls/#rpg_series:loot_reference/tier_3_weapons -\u003e spell_engine:spell_scroll": "matched minecraft:mace, share 0.33, rolls 0.04, enchanted (levels 1-5)",
       "scrolls (total)": "rolls 0.17, injected 0.17"
-    },
-    "morevillagers:chests/village/village_oceanographer": {
-      "equipment/#rpg_series:loot_reference/tier_1_treasures -\u003e #rpg_series:loot_tier/tier_1_accessories": "matched minecraft:emerald, share 0.04, rolls 0.01, plain",
-      "equipment (total)": "rolls 0.01, injected 0.01"
     },
     "promenade:chests/witch_hut": {
       "equipment/#rpg_series:loot_reference/tier_1_treasures -\u003e #rpg_series:loot_tier/tier_1_accessories": "matched minecraft:golden_apple, share 0.10, rolls 0.02, plain",

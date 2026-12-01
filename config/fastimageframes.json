@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "mapAtlas": true,
+  "mapAtlas": false,
   "atlasSize": "SIZE_4096",
   "batchFrames": true,
   "optimizedFrameModel": true,

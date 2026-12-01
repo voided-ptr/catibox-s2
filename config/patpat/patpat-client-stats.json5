@@ -1,6 +1,6 @@
 {
   "totalPatsCounter": {
-    "pats": 577
+    "pats": 627
   },
   "entities": {
     "alexsmobs:emu": {
@@ -40,10 +40,10 @@
       "pats": 2
     },
     "alexsmobs:capuchin_monkey": {
-      "pats": 2
+      "pats": 8
     },
     "alexsmobs:tasmanian_devil": {
-      "pats": 11
+      "pats": 12
     },
     "minecraft:cat": {
       "pats": 56
@@ -52,7 +52,7 @@
       "pats": 16
     },
     "minecraft:player": {
-      "pats": 89
+      "pats": 107
     },
     "minecraft:witch": {
       "pats": 2
@@ -61,7 +61,7 @@
       "pats": 2
     },
     "notchcurrency:notch_npc": {
-      "pats": 149
+      "pats": 166
     },
     "antarchy:scorpion": {
       "pats": 18
@@ -70,10 +70,10 @@
       "pats": 2
     },
     "minopp:mino_auto_player": {
-      "pats": 6
+      "pats": 7
     },
     "minecraft:villager": {
-      "pats": 26
+      "pats": 33
     },
     "unique_mobs:web_spinner_spider": {
       "pats": 5

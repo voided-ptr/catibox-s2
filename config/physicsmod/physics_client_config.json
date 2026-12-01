@@ -102,7 +102,7 @@
   "weatherClearStrength": 0.1,
   "weatherRainStrength": 1.0,
   "weatherThunderStrength": 1.4,
-  "windVolume": 1.0,
+  "windVolume": 0.0,
   "weatherRainParticleAmount": 5,
   "weatherThunderParticleAmount": 2,
   "oceanPhysics": true,

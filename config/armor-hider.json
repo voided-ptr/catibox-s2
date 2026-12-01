@@ -1,6 +1,6 @@
 {
   "configVersion": 16,
-  "helmetOpacity": 1.0,
+  "helmetOpacity": 0.0,
   "chestOpacity": 1.0,
   "legsOpacity": 1.0,
   "bootsOpacity": 1.0,
@@ -57,6 +57,10 @@
         "armory_rpgs:scarlet_robe_head": {
           "displayName": "Scarlet Hat",
           "shouldIgnore": false
+        },
+        "archers:archer_armor_head": {
+          "displayName": "Archer Hood",
+          "shouldIgnore": false
         }
       },
       "CHEST": {
@@ -87,6 +91,10 @@
         "minecraft:elytra": {
           "displayName": "Elytra",
           "shouldIgnore": false
+        },
+        "archers:archer_armor_chest": {
+          "displayName": "Archer Tunic",
+          "shouldIgnore": false
         }
       },
       "LEGS": {
@@ -112,6 +120,10 @@
         },
         "minecraft:netherite_leggings": {
           "displayName": "Netherite Leggings",
+          "shouldIgnore": false
+        },
+        "archers:archer_armor_legs": {
+          "displayName": "Archer Leggings",
           "shouldIgnore": false
         }
       },
@@ -139,12 +151,16 @@
         "minecraft:netherite_boots": {
           "displayName": "Netherite Boots",
           "shouldIgnore": false
+        },
+        "archers:archer_armor_feet": {
+          "displayName": "Archer Boots",
+          "shouldIgnore": false
         }
       },
       "OFFHAND": {
         "minecraft:shield": {
           "displayName": "Shield",
-          "shouldIgnore": false
+          "shouldIgnore": true
         }
       }
     }

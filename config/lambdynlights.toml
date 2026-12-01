@@ -1,4 +1,4 @@
-mode = "off"
+mode = "fancy"
 chunk_rebuild_scheduler = "culling"
 
 [light_sources]
@@ -591,6 +591,50 @@ chunk_rebuild_scheduler = "culling"
 
 			[light_sources.settings.entities.travelersbackpack]
 				backpack = true
+
+			[light_sources.settings.entities.icys-better-horses]
+				american_paint_horse = true
+				andalusian_horse = true
+				appaloosa_horse = true
+				arabian_horse = true
+				belgian_horse = true
+				clydesdale_horse = true
+				friesian_horse = true
+				haflinger_horse = true
+				horse_cart = true
+				icelandic_horse = true
+				morgan_horse = true
+				mustang_horse = true
+				percheron_horse = true
+				quarter_horse = true
+				shire_horse = true
+				thoroughbred_horse = true
+
+			[light_sources.settings.entities.roulettecasino]
+				casino_seat = true
+
+			[light_sources.settings.entities.betterend]
+				cubozoa = true
+				end_fish = true
+				silk_moth = true
+				dragonfly = true
+				end_slime = true
+				shadow_walker = true
+
+			[light_sources.settings.entities.minopp]
+				mino_auto_player = true
+
+			[light_sources.settings.entities.zarith]
+				physics_block = true
+
+			[light_sources.settings.entities.snuffles]
+				snuffle = true
+
+			[light_sources.settings.entities.casinodeco]
+				sofa_seat = true
+
+			[light_sources.settings.entities.ancient_remnants]
+				elderheart = true
 
 [adaptive_ticking]
 	background_sleep = true

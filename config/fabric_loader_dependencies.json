@@ -16,7 +16,12 @@
         "minecraft": "26.1.x"
       }
     },
-    "areaprotection": {
+    "havingablast": {
+      "depends": {
+        "minecraft": "26.1.x"
+      }
+    },
+    "far_out_zoom": {
       "depends": {
         "minecraft": "26.1.x"
       }
