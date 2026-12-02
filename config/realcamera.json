@@ -16,7 +16,7 @@
     "roll": 0.0
   },
   "binding": {
-    "screenModifierKey": "key.keyboard.end",
+    "screenModifierKey": "key.keyboard.unknown",
     "legacyMode": false,
     "adjustOffset": true,
     "hideFailureMessage": true,

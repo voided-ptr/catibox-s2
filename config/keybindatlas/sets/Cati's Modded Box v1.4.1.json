@@ -1,5 +1,5 @@
 {
-  "name": "Cati's Modded Box v1.4",
+  "name": "Cati's Modded Box v1.4.1",
   "bindings": {
     "artifacts.key.charm_of_shrinking.toggle": {
       "key": "key.keyboard.unknown",
@@ -802,7 +802,7 @@
       "modifier": "NONE"
     },
     "key.xtracr_realcamera.togglePerspective": {
-      "key": "key.keyboard.f6",
+      "key": "key.keyboard.f12",
       "modifier": "NONE"
     },
     "key.zarith.shift_down": {
