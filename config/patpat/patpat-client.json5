@@ -5,7 +5,7 @@
     "debugLogEnabled": false,
     "patCombination": {
       "attributeKey": {
-        "id": 342,
+        "id": 340,
         "type": "keysym"
       },
       "key": {

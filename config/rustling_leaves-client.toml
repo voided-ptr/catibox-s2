@@ -3,11 +3,11 @@
 	#are not counted: they are stored as leaf litter and cost almost nothing.
 	# Default: 8000
 	# Range: 0 ~ 40000
-	maxLeaves = 512
+	maxLeaves = 256
 	#How often leaves fall from trees (multiplier, 0 disables falling leaves).
 	# Default: 1.0
 	# Range: 0.0 ~ 10.0
-	fallRate = 0.5
+	fallRate = 0.33
 	#Whether the tree matters: birches shed more leaves, spruces and other conifers hardly any.
 	treeFallRates = true
 	#Whether leaves placed by players (hedges, leaf roofs, decorations) shed leaves and get a leaf carpet
@@ -21,7 +21,7 @@
 	#Falling leaves stop thickening it beyond this; piles you make are not limited.
 	# Default: 4
 	# Range: 0 ~ 40
-	carpetDepth = 4
+	carpetDepth = 1
 	#How many in-game days fallen leaves lie on the ground before they have rotted away. They thin out
 	#gradually, leaf by leaf; thick piles last longer than a thin carpet. Under trees new leaves keep falling,
 	#so the forest floor stays covered. 0 keeps leaves until something moves them. Snow clears leaves anyway;
@@ -31,7 +31,7 @@
 	# Range: 0.0 ~ 100.0
 	litterLifetime = 1.0
 	#Whether forests start with leaves banked against walls and trunks and the odd leaf pile.
-	naturalPiles = true
+	naturalPiles = false
 	#Size of the leaves (multiplier).
 	# Default: 1.0
 	# Range: 0.3 ~ 3.0
@@ -42,7 +42,7 @@
 	#Pixel shadows: falling leaves cast a crisp shadow on the ground under them, leaves on piles cast
 	#one on the leaves below, and piles shade the ground around their foot. With a shader pack only the
 	#shadows inside piles are drawn: the pack casts its own.
-	shadows = true
+	shadows = false
 	#Share of leaves that fall in autumn colors (yellow, orange, red, brown) instead of the tree's color.
 	# Default: 0.35
 	# Range: 0.0 ~ 1.0
@@ -51,7 +51,7 @@
 	#Beyond about 70 blocks they are drawn as a cheap simplified layer.
 	# Default: 128
 	# Range: 48 ~ 256
-	litterDistance = 96
+	litterDistance = 48
 	#Vanilla leaf litter is drawn as leaf litter of this mod: the same patches of leaves, and the leaves on top
 	#react to wind and footsteps (the patch itself stays as long as the block). Off: it keeps its flat vanilla look.
 	vanillaLeafLitter = true
@@ -69,7 +69,7 @@
 	#Leaves released when a leaves block is broken or decays.
 	# Default: 14
 	# Range: 0 ~ 64
-	leavesPerBreak = 8
+	leavesPerBreak = 16
 
 [physics]
 	#Strength of the wind (multiplier, 0 for still air). Wind is stronger in rain and thunderstorms.

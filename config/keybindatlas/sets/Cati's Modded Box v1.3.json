@@ -1,5 +1,5 @@
 {
-  "name": "Cati's Modded Box v1.2",
+  "name": "Cati's Modded Box v1.3",
   "bindings": {
     "artifacts.key.charm_of_shrinking.toggle": {
       "key": "key.keyboard.unknown",
@@ -43,22 +43,6 @@
     },
     "key.advancements": {
       "key": "key.keyboard.l",
-      "modifier": "NONE"
-    },
-    "key.armorhider.open_settings": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.armorhider.preset": {
-      "key": "key.keyboard.grave.accent",
-      "modifier": "NONE"
-    },
-    "key.armorhider.preset_quick_toggle": {
-      "key": "key.keyboard.o",
-      "modifier": "NONE"
-    },
-    "key.armorhider.toggle_keybind": {
-      "key": "key.keyboard.k",
       "modifier": "NONE"
     },
     "key.attack": {
@@ -201,10 +185,6 @@
       "key": "key.keyboard.f4",
       "modifier": "NONE"
     },
-    "key.detailab.open_config": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
     "key.disable_voice_chat": {
       "key": "key.keyboard.n",
       "modifier": "ALT"
@@ -214,11 +194,11 @@
       "modifier": "NONE"
     },
     "key.do_a_barrel_roll.pitch_down": {
-      "key": "key.keyboard.unknown",
+      "key": "key.keyboard.w",
       "modifier": "NONE"
     },
     "key.do_a_barrel_roll.pitch_up": {
-      "key": "key.keyboard.unknown",
+      "key": "key.keyboard.s",
       "modifier": "NONE"
     },
     "key.do_a_barrel_roll.roll_left": {
@@ -313,6 +293,14 @@
       "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
+    "key.entityculling.toggle": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.entityculling.toggleBoxes": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
     "key.fabrishot.screenshot": {
       "key": "key.keyboard.f9",
       "modifier": "NONE"
@@ -321,28 +309,8 @@
       "key": "key.keyboard.w",
       "modifier": "NONE"
     },
-    "key.fsit.crawl": {
-      "key": "key.keyboard.right.alt",
-      "modifier": "NONE"
-    },
-    "key.fsit.sit": {
-      "key": "key.keyboard.right.control",
-      "modifier": "NONE"
-    },
     "key.fullscreen": {
       "key": "key.keyboard.f11",
-      "modifier": "NONE"
-    },
-    "key.handycam.toggle_effects": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.heartline.hide": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.heartline.toggle": {
-      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.hide_icons": {
@@ -426,8 +394,8 @@
       "modifier": "NONE"
     },
     "key.immersive_aircraft.mouse_control": {
-      "key": "key.keyboard.grave.accent",
-      "modifier": "ALT"
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
     },
     "key.immersive_aircraft.multi_control_backward": {
       "key": "key.keyboard.s",
@@ -601,20 +569,8 @@
       "key": "key.keyboard.left.control",
       "modifier": "NONE"
     },
-    "key.presencefootsteps.debug_toggle": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.presencefootsteps.settings": {
-      "key": "key.keyboard.f10",
-      "modifier": "NONE"
-    },
-    "key.presencefootsteps.toggle": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
     "key.push_to_talk": {
-      "key": "key.keyboard.unknown",
+      "key": "key.keyboard.grave.accent",
       "modifier": "NONE"
     },
     "key.quickActions": {
@@ -749,64 +705,8 @@
       "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
-    "key.weaponmaster_ydm.opengui": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
     "key.whisper": {
       "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.xtracr_realcamera.activeConfigIndexNEXT": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.xtracr_realcamera.activeConfigIndexPREV": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.xtracr_realcamera.activeConfigIndexRESET": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.xtracr_realcamera.adjustBACK": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.xtracr_realcamera.adjustDOWN": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.xtracr_realcamera.adjustFRONT": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.xtracr_realcamera.adjustLEFT": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.xtracr_realcamera.adjustRIGHT": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.xtracr_realcamera.adjustUP": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.xtracr_realcamera.modelViewScreen": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.xtracr_realcamera.toggleAdjustMode": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.xtracr_realcamera.toggleCameraMode": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.xtracr_realcamera.togglePerspective": {
-      "key": "key.keyboard.f12",
       "modifier": "NONE"
     },
     "key.zarith.shift_down": {
@@ -818,7 +718,7 @@
       "modifier": "NONE"
     },
     "keybindings.spell_engine.bypass_spell_hotbar": {
-      "key": "key.keyboard.unknown",
+      "key": "key.keyboard.left.alt",
       "modifier": "NONE"
     },
     "keybindings.spell_engine.spell_hotbar_1": {
@@ -875,30 +775,6 @@
     },
     "patpat.keybinding.pat": {
       "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "physicsmod.keybinding.debug": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "physicsmod.keybinding.grabobject": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "physicsmod.keybinding.guiphysics": {
-      "key": "key.keyboard.f6",
-      "modifier": "NONE"
-    },
-    "physicsmod.keybinding.physicsmenu": {
-      "key": "key.keyboard.f7",
-      "modifier": "NONE"
-    },
-    "physicsmod.keybinding.togglephysics": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "talking_huds.keybinding.settings": {
-      "key": "key.keyboard.left.bracket",
       "modifier": "NONE"
     },
     "terrastorage.keybinding.favorite_item_modifier": {

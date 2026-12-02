@@ -1,6 +1,6 @@
 {
   "totalPatsCounter": {
-    "pats": 627
+    "pats": 631
   },
   "entities": {
     "alexsmobs:emu": {
@@ -44,6 +44,9 @@
     },
     "alexsmobs:tasmanian_devil": {
       "pats": 12
+    },
+    "alexsmobs:mungus": {
+      "pats": 3
     },
     "minecraft:cat": {
       "pats": 56

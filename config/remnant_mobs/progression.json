@@ -22,14 +22,14 @@
     "vital_ember": {
       "common": 0.0,
       "veteran": 0.0,
-      "elite": 0,
-      "champion": 0,
-      "remnant": 0,
-      "event_boss": 0
+      "elite": 0.02,
+      "champion": 0.15,
+      "remnant": 0.6,
+      "event_boss": 1.0
     },
-    "mending_salve": 0,
-    "hunters_draught": 0,
-    "difficulty_bonus": 0
+    "mending_salve": 0.06,
+    "hunters_draught": 0.08,
+    "difficulty_bonus": 1.0
   },
 
   // mending_salve: heals heal health over seconds. hunters_draught: drink to heal heal_fraction of
@@ -51,8 +51,8 @@
   // while enabled. hud (your client): draw it. anchor: top_left, top_right, bottom_left or bottom_right;
   // x and y: distance in GUI pixels from that corner. /remnants difficulty works for everyone either way.
   "meter": {
-    "send_to_players": false,
-    "hud": false,
+    "send_to_players": true,
+    "hud": true,
     "anchor": "bottom_right",
     "x": 6,
     "y": 26
